@@ -51,8 +51,7 @@
 	"color": "rgb(0, 48, 91)",
 	"gallery": [
 	  {"src": "images/18b_1.png", "caption": "Here is the main page of the Suffolk County 18b TIP resource dashboard. The user enters the client's address and specifies any relevant catgeory filters. On the left is a list of all nearby resources along with location/web addresses, resource descriptions, and contact info. The map at the bottom right visualizes the filtered resources within the search area."},
-	  {"src": "images/18b_2.png", "caption": "The Settings tab allows the user to customize the output of the resource list. In this case, resources will not appear separated by category, will not order starred resources at the top of this list, and will shorten each record by hiding resource descriptions. This feature allows for a flexible output that can easily be sent to clients with minimal editing required."},
-	  {"src": "images/18b_3.png", "caption": "This is the Hotlines & Helplines page. While not GIS, it is still data-based and makes use of extensive filtering. In this case, all resources reflect the selected filters of Hotlines or Helplines specializing in Mental Health or LGBTQ Concerns that support Spanish-speaking individuals."}
+	  {"src": "images/18b_2.png", "caption": "This is the Hotlines & Helplines page. While not GIS, it is still data-based and makes use of extensive filtering. In this case, all resources reflect the selected filters of Hotlines or Helplines specializing in Mental Health or LGBTQ Concerns that support Spanish-speaking individuals."}
 	]
   }
 },
